@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "pNopvG0VRS8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Sehers\\Desktop\\repos\\TacoParser1\\TacoParser1\\TacoParser1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sehers\\.nuget\\packages\\geocoordinates.core\\1.1.2\\geocoordinates.core.1.1.2.nupkg.sha512"
+  ],
+  "logs": []
+}
